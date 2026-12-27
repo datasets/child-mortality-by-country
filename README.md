@@ -17,7 +17,7 @@ In 1960 one child in four in Bangladesh died before their fifth birthday. Now it
 ## Caveats
 
 - **Many figures are estimates.** Where births and deaths are not all registered, the UN fits a trend to surveys and censuses.
-- **A flat line can mean no news.** Venezuela's figure has been the same every year since 2016, and South Sudan's hardly moves either.
+- **A flat line can mean no news.** Venezuela's figure has been the same every year since 2016, and South Sudan's since 2019.
 - **War shows up as a jump.** The rate in the West Bank and Gaza went from 14 in 2022 to 42 in 2023.
 - **Small countries swing.** In Dominica a handful of deaths moves the rate.
 - **Early years have gaps.** Nigeria, China and others have no 1960 figure.
