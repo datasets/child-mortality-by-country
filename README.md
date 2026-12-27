@@ -6,7 +6,7 @@ In 1960 one child in four in Bangladesh died before their fifth birthday. Now it
 - **South Korea in 1960 was where Nigeria is now.** About one child in nine died. In South Korea today it is one in 350.
 - **In Egypt it was almost one child in three.** Now it is about one in 45.
 - **The world's rate has fallen by 60% since 1990,** from 94 deaths per 1,000 births to 37.
-- **America has stalled.** Its rate has been stuck at 6.5 since 2018, well above the European Union's 3.9.
+- **America has stalled, a long way from the front.** Its rate has been stuck at 6.5 since 2018, and 52 countries and territories now do better, China, Russia and Sri Lanka among them. The European Union is stuck too, but at 3.9.
 - **A few places went backwards.** Dominica's rate has almost doubled since 2000. Venezuela's was 17 in 2010 and is 24 now.
 
 ## Data
